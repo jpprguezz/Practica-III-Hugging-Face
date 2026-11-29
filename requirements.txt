@@ -1,0 +1,5 @@
+gradio>=5.49,<6
+transformers==4.57.6
+torch>=2.6,<3
+sentencepiece
+sacremoses
